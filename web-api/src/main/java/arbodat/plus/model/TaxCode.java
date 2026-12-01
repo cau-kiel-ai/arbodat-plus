@@ -19,6 +19,9 @@ public class TaxCode implements Serializable {
     @Column(name = "label")
     private String label;
 
+    @Column(name = "label_la")
+    private String labelLa;
+
     @Column(name = "label_de")
     private String labelDe;
 

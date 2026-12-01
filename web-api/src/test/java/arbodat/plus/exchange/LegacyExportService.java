@@ -672,6 +672,7 @@ class LegacyExportService {
                     gen.writeObjectFieldStart("taxCode");
                     gen.writeStringField("id", taxCode.getId());
                     gen.writeStringField("label", taxCode.getLabel());
+                    gen.writeStringField("labelLa", taxCode.getLabelLa());
                     gen.writeStringField("labelDe", taxCode.getLabelDe());
                     gen.writeStringField("labelEn", taxCode.getLabelEn());
                     gen.writeStringField("labelFr", taxCode.getLabelFr());

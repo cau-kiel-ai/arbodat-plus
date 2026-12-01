@@ -169,6 +169,7 @@ async function collectDanteAttributes() {
                     newEntry = {
                         id:       item.uri,
                         label:    item.notation[0],
+                        labelLa: item.prefLabel?.la ?? null,
                         labelDe: item.hiddenLabel?.de?.[0] ?? null,
                         labelEn: item.hiddenLabel?.en?.[0] ?? null,
                         labelFr: item.hiddenLabel?.fr?.[0] ?? null,

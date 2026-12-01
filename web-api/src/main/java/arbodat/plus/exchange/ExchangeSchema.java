@@ -95,6 +95,7 @@ public final class ExchangeSchema {
 
     private static final EntitySpec<TaxCode> TAX_CODE_SPEC = lookup(TAX_CODE, TaxCode.class, TaxCode::getId, List.of(
             str("label", TaxCode::getLabel, TaxCode::setLabel),
+            str("labelLa", TaxCode::getLabelLa, TaxCode::setLabelLa),
             str("labelDe", TaxCode::getLabelDe, TaxCode::setLabelDe),
             str("labelEn", TaxCode::getLabelEn, TaxCode::setLabelEn),
             str("labelFr", TaxCode::getLabelFr, TaxCode::setLabelFr),
