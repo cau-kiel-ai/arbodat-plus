@@ -1,7 +1,6 @@
 # ArboDat+
 [![CI](https://github.com/cau-kiel-ai/arbodat-plus/actions/workflows/ci.yml/badge.svg)](https://github.com/cau-kiel-ai/arbodat-plus/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/cau-kiel-ai/arbodat-plus?include_prereleases&label=version)](https://github.com/cau-kiel-ai/arbodat-plus/releases)
-[![License](https://img.shields.io/badge/license-BSD--2--Clause-blue)](LICENSE)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.17938311-blue)](https://doi.org/10.5281/zenodo.17938311)
 ![Docker](https://img.shields.io/badge/Docker-required-2496ED?logo=docker&logoColor=white)
 
