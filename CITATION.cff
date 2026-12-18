@@ -8,6 +8,10 @@ authors:
   - family-names: Ketelsen
     given-names: Marten
     affiliation: "Kiel University"
+  - family-names: Mennenga
+    given-names: Moritz
+    affiliation: "Lower Saxony Institute for Historical Coastal Research"
+    orcid: "https://orcid.org/0000-0003-1521-8929"
 title: "ArboDat+"
 version: "5.0.1"
 doi: 10.5281/zenodo.17938311
